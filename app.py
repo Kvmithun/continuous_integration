@@ -4,14 +4,11 @@ from sklearn.datasets import load_iris
 
 st.title("Iris Flower Prediction")
 
-# Load data
 iris = load_iris()
 
-# Train model
 model = DecisionTreeClassifier()
 model.fit(iris.data, iris.target)
 
-# Input
 sepal_length = st.number_input("Sepal Length", value=5.0)
 sepal_width = st.number_input("Sepal Width", value=3.0)
 petal_length = st.number_input("Petal Length", value=1.5)
